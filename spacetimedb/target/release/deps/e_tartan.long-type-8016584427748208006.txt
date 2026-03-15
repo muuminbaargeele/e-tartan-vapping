@@ -1,0 +1,1 @@
+for<'a> fn(&'a ReducerContext, std::string::String, std::string::String, std::string::String, i64, std::string::String, Option<std::string::String>, Option<std::string::String>) -> Result<Tournament, std::string::String> {create_tournament}

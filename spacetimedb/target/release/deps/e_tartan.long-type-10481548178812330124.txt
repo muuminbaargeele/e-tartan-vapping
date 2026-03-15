@@ -1,0 +1,1 @@
+for<'a> fn(&'a ReducerContext, std::string::String, std::string::String, std::string::String, std::string::String) -> Result<Player, std::string::String> {create_player}

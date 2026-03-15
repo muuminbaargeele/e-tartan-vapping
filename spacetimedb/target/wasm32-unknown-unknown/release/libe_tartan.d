@@ -1,0 +1,1 @@
+/Users/ahmedmumin/Downloads/e-tartan\ Tournament\ Platform/spacetimedb/target/wasm32-unknown-unknown/release/libe_tartan.rlib: /Users/ahmedmumin/Downloads/e-tartan\ Tournament\ Platform/spacetimedb/src/lib.rs
